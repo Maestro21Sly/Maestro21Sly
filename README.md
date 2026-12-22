@@ -6,10 +6,14 @@ My experience includes two NVIDIA internships in ASIC physical design, where I w
 
 ## Selected work
 
-- **CircuitModeler — in development:** structured interpretation of microelectronics questions, retrieval-assisted model selection, and prototype symbolic circuit analysis. [Project overview](https://github.com/Maestro21Sly/SylvesterJohannesArizieCircuit_Modeler)
-- **32-bit CPU and FPGA vehicle:** I built the processor for a team keyboard-controlled vehicle project, including a five-stage pipeline, hazard handling, and arithmetic units. Source is not yet published on this profile.
-- **Engineering & computing coursework:** MATLAB/Simulink signal processing, electrical-engineering design artifacts, and Java data-structures projects. [Explore the archive](https://github.com/Maestro21Sly/Projects)
-- **GhanaConstruct — in development:** a venture project exploring construction workflows and coordination in Ghana.
+- **CircuitModeler:** solves and explains microelectronics problems using machine learning, symbolic models and a custom circuit simulator.
+- **SnapCampus:** a campus photography marketplace for iOS, Android and the web, with bookings, real-time chat and reviews.
+- **GhanaConstruct:** a construction platform that helps homeowners in Ghana find artisans, track milestones and pay through escrow.
+- **HSync:** a health records prototype for field teams that keeps working without internet.
+- **ConceptBLU Rowing:** racing and soccer games controlled by a Concept2 rowing machine.
+- **32-bit CPU and FPGA vehicle:** the processor for a team keyboard-controlled vehicle, with a five-stage pipeline, hazard handling and arithmetic units.
+
+The code for these projects is private for now. I'm happy to walk through any of them.
 
 ## Interests
 
